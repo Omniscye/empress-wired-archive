@@ -1,7 +1,7 @@
 {
-  "generatedAt": "2026-12-02T01:56:37.103Z",
+  "generatedAt": "2026-12-03T06:52:43.888Z",
   "thunderstore": {
-    "totalDownloads": 34190,
+    "totalDownloads": 34226,
     "totalMods": 4,
     "teams": {
       "Omniscye": {
@@ -14,7 +14,7 @@
         "displayName": "Empress",
         "url": "https://thunderstore.io/c/repo/p/Empress_AI/",
         "mods": 4,
-        "downloads": 34190
+        "downloads": 34226
       }
     }
   },
@@ -35,7 +35,7 @@
       "displayTeam": "Empress",
       "name": "The_Elevator",
       "displayName": "The Elevator",
-      "downloads": 24957,
+      "downloads": 24986,
       "ratings": 4,
       "version": "2.2.1",
       "description": "A 100-floor elevator level for REPO where every stop opens into a random good or bad event, creepy challenges, solo errands, jackpots, and cabin disasters.",
@@ -55,7 +55,7 @@
       "displayTeam": "Empress",
       "name": "Date_Everything",
       "displayName": "Date Everything",
-      "downloads": 6755,
+      "downloads": 6760,
       "ratings": 2,
       "version": "2.0.1",
       "description": "Date 83 avatars in REPO. Flirt with items, walls, ceilings, enemies, extractors, carts, doors, valuables, and more. Build love, earn rewards, deal with jealousy, and unlock followers.",
@@ -76,7 +76,7 @@
       "displayTeam": "Empress",
       "name": "You_Vs_AI",
       "displayName": "You Vs AI",
-      "downloads": 1252,
+      "downloads": 1254,
       "ratings": 1,
       "version": "1.0.1",
       "description": "Empress A.I. has escaped Omniscye's sandbox - She now watches how you play, builds frustration, and uses the level against you so you can try to survive her little god complex.",

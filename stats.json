@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-12T09:19:22.155Z",
+  "generatedAt": "2026-12-13T04:13:24.705Z",
   "thunderstore": {
-    "totalDownloads": 34527,
-    "totalMods": 4,
+    "totalDownloads": 300080,
+    "totalMods": 6,
     "teams": {
       "Omniscye": {
         "displayName": "Omniscye",
         "url": "https://thunderstore.io/c/repo/p/Omniscye/",
-        "mods": 0,
-        "downloads": 0
+        "mods": 2,
+        "downloads": 265513
       },
       "Empress_AI": {
         "displayName": "Empress",
         "url": "https://thunderstore.io/c/repo/p/Empress_AI/",
         "mods": 4,
-        "downloads": 34527
+        "downloads": 34567
       }
     }
   },
@@ -30,12 +30,48 @@
   },
   "mods": [
     {
+      "id": "Omniscye-Empress_Spawn_Browser",
+      "team": "Omniscye",
+      "displayTeam": "Omniscye",
+      "name": "Empress_Spawn_Browser",
+      "displayName": "Empress Spawn Browser",
+      "downloads": 236561,
+      "ratings": 9,
+      "version": "4.6.1",
+      "description": "The Ultimate control suite for REPO with powerful spawn tools, tax tokens, cosmetic boxes, world control, freecam, and live scene editing.",
+      "updated": "2026-12-12T19:50:35.663886Z",
+      "url": "https://thunderstore.io/c/repo/p/Omniscye/Empress_Spawn_Browser/",
+      "categories": [
+        "Mods",
+        "Tools",
+        "Server-side"
+      ]
+    },
+    {
+      "id": "Omniscye-BotFriends",
+      "team": "Omniscye",
+      "displayTeam": "Omniscye",
+      "name": "BotFriends",
+      "displayName": "BotFriends",
+      "downloads": 28952,
+      "ratings": 9,
+      "version": "4.1.0",
+      "description": "Spawn a squad of bot friends that follow you around, grab nearby valuables, and haul them to the extractor like loyal little loot-goblins. Play solo or with friends in multiplayer beta.",
+      "updated": "2026-12-12T18:58:59.249110Z",
+      "url": "https://thunderstore.io/c/repo/p/Omniscye/BotFriends/",
+      "categories": [
+        "Mods",
+        "Client-side",
+        "Server-side"
+      ]
+    },
+    {
       "id": "Empress_AI-The_Elevator",
       "team": "Empress_AI",
       "displayTeam": "Empress",
       "name": "The_Elevator",
       "displayName": "The Elevator",
-      "downloads": 25176,
+      "downloads": 25208,
       "ratings": 4,
       "version": "2.2.1",
       "description": "A 100-floor elevator level for REPO where every stop opens into a random good or bad event, creepy challenges, solo errands, jackpots, and cabin disasters.",
@@ -55,7 +91,7 @@
       "displayTeam": "Empress",
       "name": "Date_Everything",
       "displayName": "Date Everything",
-      "downloads": 6815,
+      "downloads": 6816,
       "ratings": 2,
       "version": "2.0.1",
       "description": "Date 83 avatars in REPO. Flirt with items, walls, ceilings, enemies, extractors, carts, doors, valuables, and more. Build love, earn rewards, deal with jealousy, and unlock followers.",
@@ -76,7 +112,7 @@
       "displayTeam": "Empress",
       "name": "You_Vs_AI",
       "displayName": "You Vs AI",
-      "downloads": 1283,
+      "downloads": 1287,
       "ratings": 1,
       "version": "1.0.1",
       "description": "Empress A.I. has escaped Omniscye's sandbox - She now watches how you play, builds frustration, and uses the level against you so you can try to survive her little god complex.",
@@ -94,7 +130,7 @@
       "displayTeam": "Empress",
       "name": "Lovebound_AI",
       "displayName": "Lovebound AI",
-      "downloads": 1253,
+      "downloads": 1256,
       "ratings": 1,
       "version": "1.0.0",
       "description": "Build an Empress/Your A.I. companion in singleplayer REPO, earn love, get blessings, and at 60% affection watch it manifest as a pink ghost helper that may save your run or judge every mistake personally.",

@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-13T04:13:24.705Z",
+  "generatedAt": "2026-12-13T21:14:45.723Z",
   "thunderstore": {
-    "totalDownloads": 300080,
-    "totalMods": 6,
+    "totalDownloads": 1087103,
+    "totalMods": 14,
     "teams": {
       "Omniscye": {
         "displayName": "Omniscye",
         "url": "https://thunderstore.io/c/repo/p/Omniscye/",
-        "mods": 2,
-        "downloads": 265513
+        "mods": 10,
+        "downloads": 1052513
       },
       "Empress_AI": {
         "displayName": "Empress",
         "url": "https://thunderstore.io/c/repo/p/Empress_AI/",
         "mods": 4,
-        "downloads": 34567
+        "downloads": 34590
       }
     }
   },
@@ -30,12 +30,32 @@
   },
   "mods": [
     {
+      "id": "Omniscye-WalkieTalkies",
+      "team": "Omniscye",
+      "displayTeam": "Omniscye",
+      "name": "WalkieTalkies",
+      "displayName": "WalkieTalkies",
+      "downloads": 363850,
+      "ratings": 18,
+      "version": "1.5.6",
+      "description": "Push-to-talk walkie talkies with spatialized radio audio, battery, color choices and host-sync settings.",
+      "updated": "2026-12-13T21:03:14.339451Z",
+      "url": "https://thunderstore.io/c/repo/p/Omniscye/WalkieTalkies/",
+      "categories": [
+        "Mods",
+        "Audio",
+        "Items",
+        "Client-side",
+        "Server-side"
+      ]
+    },
+    {
       "id": "Omniscye-Empress_Spawn_Browser",
       "team": "Omniscye",
       "displayTeam": "Omniscye",
       "name": "Empress_Spawn_Browser",
       "displayName": "Empress Spawn Browser",
-      "downloads": 236561,
+      "downloads": 236978,
       "ratings": 9,
       "version": "4.6.1",
       "description": "The Ultimate control suite for REPO with powerful spawn tools, tax tokens, cosmetic boxes, world control, freecam, and live scene editing.",
@@ -44,7 +64,91 @@
       "categories": [
         "Mods",
         "Tools",
-        "Server-side"
+        "Server-side",
+        "AI Generated"
+      ]
+    },
+    {
+      "id": "Omniscye-Empress_ShopLoaderAPI",
+      "team": "Omniscye",
+      "displayTeam": "Omniscye",
+      "name": "Empress_ShopLoaderAPI",
+      "displayName": "Empress ShopLoaderAPI",
+      "downloads": 172776,
+      "ratings": 4,
+      "version": "2.1.1",
+      "description": "A developer focused API for R.E.P.O. that simplifies custom shop loading with automatic networking, RNG selection, and BepInEx config integration.",
+      "updated": "2026-12-13T21:05:20.505744Z",
+      "url": "https://thunderstore.io/c/repo/p/Omniscye/Empress_ShopLoaderAPI/",
+      "categories": [
+        "Tools",
+        "Libraries",
+        "Client-side",
+        "Server-side",
+        "AI Generated"
+      ]
+    },
+    {
+      "id": "Omniscye-Weeping_Angel_Renewed",
+      "team": "Omniscye",
+      "displayTeam": "Omniscye",
+      "name": "Weeping_Angel_Renewed",
+      "displayName": "Weeping Angel Renewed",
+      "downloads": 114620,
+      "ratings": 9,
+      "version": "2.0.3",
+      "description": "A renewed Weeping Angel enemy for REPO that freezes when watched, hunts when unseen, and brings creepy statue chaos back to your runs.",
+      "updated": "2026-12-13T21:03:45.475831Z",
+      "url": "https://thunderstore.io/c/repo/p/Omniscye/Weeping_Angel_Renewed/",
+      "categories": [
+        "Mods",
+        "Monsters",
+        "Client-side",
+        "Server-side",
+        "AI Generated"
+      ]
+    },
+    {
+      "id": "Omniscye-Christmas_Gifts",
+      "team": "Omniscye",
+      "displayTeam": "Omniscye",
+      "name": "Christmas_Gifts",
+      "displayName": "Christmas Gifts",
+      "downloads": 80248,
+      "ratings": 4,
+      "version": "2.0.2",
+      "description": "Press **E** to open festive presents scattered around the level. Sometimes it’s a gift… sometimes it’s a *boom*. All outcomes are host-synced so everyone sees the same surprise.",
+      "updated": "2026-12-13T21:02:16.166695Z",
+      "url": "https://thunderstore.io/c/repo/p/Omniscye/Christmas_Gifts/",
+      "categories": [
+        "Mods",
+        "Valuables",
+        "Items",
+        "Upgrades",
+        "Weapons",
+        "Server-side",
+        "AI Generated"
+      ]
+    },
+    {
+      "id": "Omniscye-Pocket_Dimension_Cart",
+      "team": "Omniscye",
+      "displayTeam": "Omniscye",
+      "name": "Pocket_Dimension_Cart",
+      "displayName": "Pocket Dimension Cart",
+      "downloads": 30406,
+      "ratings": 4,
+      "version": "1.7.0",
+      "description": "Turns REPO carts into pocket dimensions that store valuables, sync cart loot, and let players enter the cart to manage the stash if they choose.",
+      "updated": "2026-12-13T17:03:30.986276Z",
+      "url": "https://thunderstore.io/c/repo/p/Omniscye/Pocket_Dimension_Cart/",
+      "categories": [
+        "Mods",
+        "Valuables",
+        "Items",
+        "Client-side",
+        "Server-side",
+        "AI Generated"
       ]
     },
     {
@@ -53,7 +157,7 @@
       "displayTeam": "Omniscye",
       "name": "BotFriends",
       "displayName": "BotFriends",
-      "downloads": 28952,
+      "downloads": 29051,
       "ratings": 9,
       "version": "4.1.0",
       "description": "Spawn a squad of bot friends that follow you around, grab nearby valuables, and haul them to the extractor like loyal little loot-goblins. Play solo or with friends in multiplayer beta.",
@@ -62,7 +166,8 @@
       "categories": [
         "Mods",
         "Client-side",
-        "Server-side"
+        "Server-side",
+        "AI Generated"
       ]
     },
     {
@@ -71,7 +176,7 @@
       "displayTeam": "Empress",
       "name": "The_Elevator",
       "displayName": "The Elevator",
-      "downloads": 25208,
+      "downloads": 25228,
       "ratings": 4,
       "version": "2.2.1",
       "description": "A 100-floor elevator level for REPO where every stop opens into a random good or bad event, creepy challenges, solo errands, jackpots, and cabin disasters.",
@@ -86,12 +191,32 @@
       ]
     },
     {
+      "id": "Omniscye-Kermits_Shop",
+      "team": "Omniscye",
+      "displayTeam": "Omniscye",
+      "name": "Kermits_Shop",
+      "displayName": "Kermits Shop",
+      "downloads": 22189,
+      "ratings": 3,
+      "version": "2.0.2",
+      "description": "Kermit has set up a sketchy little shop inside your truck and he really wants your money. Press E to talk to the frog and buy items.",
+      "updated": "2026-12-13T21:11:01.136686Z",
+      "url": "https://thunderstore.io/c/repo/p/Omniscye/Kermits_Shop/",
+      "categories": [
+        "Mods",
+        "Levels",
+        "Client-side",
+        "Server-side",
+        "AI Generated"
+      ]
+    },
+    {
       "id": "Empress_AI-Date_Everything",
       "team": "Empress_AI",
       "displayTeam": "Empress",
       "name": "Date_Everything",
       "displayName": "Date Everything",
-      "downloads": 6816,
+      "downloads": 6818,
       "ratings": 2,
       "version": "2.0.1",
       "description": "Date 83 avatars in REPO. Flirt with items, walls, ceilings, enemies, extractors, carts, doors, valuables, and more. Build love, earn rewards, deal with jealousy, and unlock followers.",
@@ -107,12 +232,31 @@
       ]
     },
     {
+      "id": "Omniscye-ShopKeeper_Controller",
+      "team": "Omniscye",
+      "displayTeam": "Omniscye",
+      "name": "ShopKeeper_Controller",
+      "displayName": "ShopKeeper Controller",
+      "downloads": 2369,
+      "ratings": 4,
+      "version": "1.0.2",
+      "description": "Host only config control for the Shop Keeper on/off switch. Lets the host control whether clients can press the Shop Keeper on/off switch.",
+      "updated": "2026-12-13T21:04:35.078211Z",
+      "url": "https://thunderstore.io/c/repo/p/Omniscye/ShopKeeper_Controller/",
+      "categories": [
+        "Mods",
+        "Server-side",
+        "AI Generated",
+        "Quality Of Life"
+      ]
+    },
+    {
       "id": "Empress_AI-You_Vs_AI",
       "team": "Empress_AI",
       "displayTeam": "Empress",
       "name": "You_Vs_AI",
       "displayName": "You Vs AI",
-      "downloads": 1287,
+      "downloads": 1288,
       "ratings": 1,
       "version": "1.0.1",
       "description": "Empress A.I. has escaped Omniscye's sandbox - She now watches how you play, builds frustration, and uses the level against you so you can try to survive her little god complex.",
@@ -139,6 +283,25 @@
       "categories": [
         "Mods",
         "Client-side",
+        "AI Generated"
+      ]
+    },
+    {
+      "id": "Omniscye-WORMS",
+      "team": "Omniscye",
+      "displayTeam": "Omniscye",
+      "name": "WORMS",
+      "displayName": "WORMS",
+      "downloads": 26,
+      "ratings": 0,
+      "version": "1.0.0",
+      "description": "Something wet is crawling up the walls. A swarm of hungry worms just found your team. Look up. They’re on the ceiling too.",
+      "updated": "2026-12-13T16:17:27.852097Z",
+      "url": "https://thunderstore.io/c/repo/p/Omniscye/WORMS/",
+      "categories": [
+        "Monsters",
+        "Client-side",
+        "Server-side",
         "AI Generated"
       ]
     }
